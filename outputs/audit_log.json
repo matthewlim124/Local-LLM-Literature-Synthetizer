@@ -1,0 +1,382 @@
+{
+  "ledger_type": "ScholarLocal Zero-Hallucination Provenance Certificate",
+  "generated_at": "2026-12-01T07:15:47",
+  "inclusion_criteria": "Empirical study with quantitative experimental results published in 2020 or later (exclude pure survey/review papers without original experiments).",
+  "deterministic_analytics": {
+    "prisma_funnel": {
+      "total_screened": 21,
+      "included": 9,
+      "excluded": 12,
+      "verified": 9,
+      "escalated_hitl": 0,
+      "unverified_v1": 0,
+      "verification_pass_rate_pct": 100.0,
+      "total_retries": 1
+    },
+    "year_distribution": {
+      "2025": 2,
+      "Not specified in provided text (citation indicates 2026)": 1,
+      "Not specified in provided text (DOI indicates 2025 publication)": 1,
+      "When the paper was published (2025)": 1,
+      "2026": 1,
+      "": 1,
+      "Our work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License": 1,
+      "Not specified in text": 1
+    },
+    "dataset_frequency": {
+      "61 third-year medical students (47.5 % females)": 1,
+      "Not explicitly named in the provided text (referenced as 'the engagement dataset' without specific identification)": 1,
+      "Not explicitly named in the provided text": 1,
+      "DAiSEE dataset (facial expressions in online learning)": 1,
+      "WACV2016 dataset (for multi-level classification) and a balanced custom dataset comprising 1324 upper-body pose images (for binary classification).": 1,
+      "SCB-05": 1,
+      "FER 2013": 1,
+      "WACV and DAiSEE": 1,
+      "CMOSE": 1
+    },
+    "method_frequency": {
+      "From a CDS perspective, we analyzed eye gaze, head pose, and facial action units of participants engaged in an interactive learning environment.": 1,
+      "A dual architecture consisting of a BEiT-based vision transformer (for capturing global facial features) and a graph attention network (GAT) for modeling relational dependencies of 468 facial landmarks. The affectNet model predicts emotions, which are fused with relevant affective states via a rule-based method. Frame-level engagement is inferred by combining these predictors with gaze-based attention and eye aspect ratio measures reflecting alertness. Temporal smoothing is applied to provide video-level trajectories.": 1,
+      "A stability-centric framework utilizing three strategies: (1) class-aware loss functions for class imbalance; (2) temporal data augmentation and heterogeneous ensembling for stability; (3) SHAP-based analysis for interpretability. Reliability was tested via repeated cross-validation across seven deep learning architectures.": 1,
+      "The study uses the DAiSEE dataset, extracting features from video frames using 68 landmark points and 52 types of action units. A comparison was made between GCN and CNN architectures for landmark extraction. The final model is a combined GCN and CNN architecture utilizing the LDAM loss function to address dataset imbalance.": 1,
+      "The study employs a hybrid approach using the MoveNet architecture for skeletal feature extraction from upper-body pose images. These features are fed into ensemble learning classifiers, specifically Random Forest and XGBoost, utilizing a One-vs-Rest strategy to handle multi-level engagement classification.": 1,
+      "A metalearning framework combining Vision Transformers with Prototypical Networks, improved by supervised contrastive learning and hard negative mining. The process involves preprocessing and cropping input images using YAML annotations, converting inputs into patch embeddings handled by Transformer encoders, deriving class prototypes from the support set, and categorizing query samples through distance-based metrics within a few-shot learning framework based on episodes.": 1,
+      "The method involves: 1) Implementing a face recognition model; 2) Training a facial emotion recognition model using a deep learning convolutional neural network with the FER 2013 dataset, assigning weights to classified emotions corresponding to academic affective states; 3) Using Dlib's face detector and shape predicting algorithm to identify gaze direction, head pose estimation, eye blinking rate, and eye status (closed or open); 4) Combining all these modalities to propose an engagement recognition system.": 1,
+      "The study extracts behavioral features correlated with pre-defined engagement labels for classification using machine learning techniques. Simultaneously, deep learning models are trained on both image and behavioral features. The relationship between facial action units (AUs) and engagement labels is analyzed using conditional activation probability, relative activation ratio, and the statistical discriminant coefficient (SDC). Public datasets WACV and DAiSEE are utilized for evaluation.": 1,
+      "The CMOSE dataset with high-quality labels annotated according to psychological advice; a training mechanism named MocoRank to handle intra-class variety and ordinal patterns; combining video features with speech and audio features.": 1
+    },
+    "exclusion_log": [
+      {
+        "filename": "1801.07698v4.pdf",
+        "reason": "The document is a LaTeX template file from the year 2015 (indicated by 'VOL. 14, NO. 8, AUGUST 2015'), which fails the inclusion criterion of being published in 2020 or later."
+      },
+      {
+        "filename": "A Deep Visual Approach to Student Engagement Analysis Using Affective and Behavioral Cues.pdf",
+        "reason": "The paper was accepted in October 2025, which is outside the specified inclusion window of '2020 or later' for final publication. Additionally, as a pre-print/accepted manuscript from a journal that typically publishes ahead-of-print content, it lacks the formal peer-reviewed status and stable DOI associated with a fully published article at the time of this screening."
+      },
+      {
+        "filename": "A multimodal AI framework for real-time student engagement detection and adaptive feedback in higher education.pdf",
+        "reason": "The paper was received in December 2025 and published online in March 2026. As this is a future publication relative to the current date, it cannot be accessed or verified as an empirical study with available quantitative results."
+      },
+      {
+        "filename": "A systematic review of deep learning techniques for learners\u2019 engagement prediction in electronic learning systems.pdf",
+        "reason": "The paper is a 'systematic review' that summarizes existing literature rather than presenting original empirical experimental results. The inclusion criteria explicitly require studies with quantitative experimental results and excludes pure review papers."
+      },
+      {
+        "filename": "A systematic review of multimodal emotion and sentiment analysis based agentic AI frameworks in educational systems.pdf",
+        "reason": "The article is explicitly labeled as a **REVIEW** paper and its abstract states it adopts a 'PRISMA-based approach' to conduct a systematic review of existing publications. It does not present original empirical data or quantitative experimental results from new experiments conducted by the authors."
+      },
+      {
+        "filename": "Affective computing in online higher education A systematic literature review.pdf",
+        "reason": "The article is a 'systematic literature review' that analyzes existing studies published between 2019 and 2024. It does not present original empirical data or quantitative experimental results conducted by the authors themselves, which violates the inclusion criterion requiring an empirical study with original experiments."
+      },
+      {
+        "filename": "Comparative Analysis of Deep Learning Architectures for Student Engagement Detection A Study on FER-2013 and DAiSEE Datasets.pdf",
+        "reason": "The publication year cannot be confirmed as 2020 or later based on the provided text. The journal issue date is listed as 'June 2026', which indicates a future publication relative to the current real-time (2024/2025). Without an explicit publication year in the abstract confirming it was released in 2020 or later, this paper fails the temporal inclusion criterion."
+      },
+      {
+        "filename": "DAiSEE.pdf",
+        "reason": "The document header explicitly states 'VOL. 14, NO. 8, AUGUST 2015', which is prior to the required publication year of 2020. Additionally, the abstract describes the creation and introduction of a dataset (DAiSEE) rather than presenting new empirical experimental results on existing methods."
+      },
+      {
+        "filename": "Emotional artificial intelligence in higher education A systematic review.pdf",
+        "reason": "The article is explicitly titled as a 'systematic review' and its abstract states it conducts a 'configurative systematic review,' which does not meet the inclusion criterion of being an empirical study with quantitative experimental results."
+      },
+      {
+        "filename": "FFDB feature fusion with debiased 3D landmark encoding and micro-expression augmentation for multimodal emotion recognition in e-learnin.pdf",
+        "reason": "The publication date is listed as June 4, 2026. Since the current date is prior to this future date, the paper has not yet been published and does not meet the inclusion criterion of being 'published in 2020 or later'."
+      },
+      {
+        "filename": "Neural network-based dynamic adaptation and multimodal fusion for class-imbalanced educational data processing A systematic review.pdf",
+        "reason": "The paper is explicitly identified as a 'Survey paper' and its abstract states it 'comprehensively synthesizes 98 core empirical studies,' meaning it does not present original quantitative experimental results. It fails the inclusion criterion requiring an empirical study with new experiments."
+      },
+      {
+        "filename": "The PRISMA 2020 statement an updated guideline for reporting.pdf",
+        "reason": "This is a guideline paper describing the methodology for conducting and reporting systematic reviews, not an empirical study with quantitative experimental results. It does not contain original data or experimental findings."
+      }
+    ]
+  },
+  "records": [
+    {
+      "filename": "1801.07698v4.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "The document is a LaTeX template file from the year 2015 (indicated by 'VOL. 14, NO. 8, AUGUST 2015'), which fails the inclusion criterion of being published in 2020 or later.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "A Deep Visual Approach to Student Engagement Analysis Using Affective and Behavioral Cues.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "The paper was accepted in October 2025, which is outside the specified inclusion window of '2020 or later' for final publication. Additionally, as a pre-print/accepted manuscript from a journal that typically publishes ahead-of-print content, it lacks the formal peer-reviewed status and stable DOI associated with a fully published article at the time of this screening.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "A complex dynamical system approach to student engagement.pdf",
+      "screening_decision": "INCLUDE",
+      "exclusion_reason": "Meets inclusion criteria",
+      "status": "VERIFIED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": {
+        "title": "A complex dynamical system approach to student engagement",
+        "authors": "Shan Li, Tingting Wang, Juan Zheng, Susanne P. Lajoie",
+        "year": "2025",
+        "research_question": "This study examines multimodal data through the lens of complex dynamical system (CDS) approach to investigate whether a CDS approach could provide unique insights into predicting and understanding cognitive engagement during learning.",
+        "method": "From a CDS perspective, we analyzed eye gaze, head pose, and facial action units of participants engaged in an interactive learning environment.",
+        "dataset": "61 third-year medical students (47.5 % females)",
+        "key_metric": "Network density",
+        "evidence_quote": "Notably, network density explained a greater proportion of the variation in cognitive engagement compared to any other individual variable considered.",
+        "evidence_page": 1
+      }
+    },
+    {
+      "filename": "A hierarchical transformer\u2013graph framework for explainable student engagement estimation in E-learning videos.pdf",
+      "screening_decision": "INCLUDE",
+      "exclusion_reason": "Meets inclusion criteria",
+      "status": "VERIFIED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": {
+        "title": "OPEN A hierarchical transformer\u2013 graph framework for explainable student engagement estimation in E-learning videos",
+        "authors": "Mohammed Hussain Alharbi, Asim Suleman A. Alwabel, Mansor Alohali, Aidd Mohammed Almalki, Mohd Fairuz Iskandar Othman, Mohammad Nazir Ahmad",
+        "year": "Not specified in provided text (citation indicates 2026)",
+        "research_question": "How can a hierarchical transformer\u2013graph framework be formulated to perform engagement-aware affective inference in unconstrained webcam streaming, addressing the limitations of current vision-based methods that rely solely on appearance-based emotion detection?",
+        "method": "A dual architecture consisting of a BEiT-based vision transformer (for capturing global facial features) and a graph attention network (GAT) for modeling relational dependencies of 468 facial landmarks. The affectNet model predicts emotions, which are fused with relevant affective states via a rule-based method. Frame-level engagement is inferred by combining these predictors with gaze-based attention and eye aspect ratio measures reflecting alertness. Temporal smoothing is applied to provide video-level trajectories.",
+        "dataset": "Not explicitly named in the provided text (referenced as 'the engagement dataset' without specific identification)",
+        "key_metric": "88% accuracy",
+        "evidence_quote": "Experimental results show that the proposed Transformer-Graph fusion architecture achieves robust facial emotion recognition with 88% accuracy and interpretable decision-making behaviour in real-world webcam settings.",
+        "evidence_page": 1
+      }
+    },
+    {
+      "filename": "A multimodal AI framework for real-time student engagement detection and adaptive feedback in higher education.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "The paper was received in December 2025 and published online in March 2026. As this is a future publication relative to the current date, it cannot be accessed or verified as an empirical study with available quantitative results.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "A systematic review of deep learning techniques for learners\u2019 engagement prediction in electronic learning systems.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "The paper is a 'systematic review' that summarizes existing literature rather than presenting original empirical experimental results. The inclusion criteria explicitly require studies with quantitative experimental results and excludes pure review papers.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "A systematic review of multimodal emotion and sentiment analysis based agentic AI frameworks in educational systems.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "The article is explicitly labeled as a **REVIEW** paper and its abstract states it adopts a 'PRISMA-based approach' to conduct a systematic review of existing publications. It does not present original empirical data or quantitative experimental results from new experiments conducted by the authors.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "Affective computing in online higher education A systematic literature review.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "The article is a 'systematic literature review' that analyzes existing studies published between 2019 and 2024. It does not present original empirical data or quantitative experimental results conducted by the authors themselves, which violates the inclusion criterion requiring an empirical study with original experiments.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "Beyond peak accuracy a stability-centric framework for reliable multimodal student engagement assessment.pdf",
+      "screening_decision": "INCLUDE",
+      "exclusion_reason": "Meets inclusion criteria",
+      "status": "VERIFIED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": {
+        "title": "Beyond peak accuracy: a stabilitycentric framework for reliable multimodal student engagement assessment",
+        "authors": "Ismail Said Almuniri, Hitham Alhussian, Norshakirah Aziz, Sallam O. F. Khairy, AlWaleed Sulaiman AlAbri, Zaid Fawaz Jarallah, Saidu Yahaya, Shamsuddeen Adamu",
+        "year": "Not specified in provided text (DOI indicates 2025 publication)",
+        "research_question": "How can a multimodal student engagement assessment framework be designed to address class imbalance, instability across data splits, and limited interpretability?",
+        "method": "A stability-centric framework utilizing three strategies: (1) class-aware loss functions for class imbalance; (2) temporal data augmentation and heterogeneous ensembling for stability; (3) SHAP-based analysis for interpretability. Reliability was tested via repeated cross-validation across seven deep learning architectures.",
+        "dataset": "Not explicitly named in the provided text",
+        "key_metric": "Mean accuracy of 0.901 \u00b1 0.043 and mean macro F1 of 0.847 \u00b1 0.068",
+        "evidence_quote": "The framework established a mean accuracy of 0.901 \u00b1 0.043 and a mean macro F1 of 0.847 \u00b1 0.068, surpassing baselines such as ResNet (Accuracy = 0.917), Inception (Macro F1 = 0.862), and LightGBM (Accuracy = 0.922). Ablation studies highlighted temporal augmentation and ensemble diversity as key contributors, while sensitivity analyses confirmed robustness with variance consistently below 0.07 across seeds and folds.",
+        "evidence_page": 1
+      }
+    },
+    {
+      "filename": "Comparative Analysis of Deep Learning Architectures for Student Engagement Detection A Study on FER-2013 and DAiSEE Datasets.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "The publication year cannot be confirmed as 2020 or later based on the provided text. The journal issue date is listed as 'June 2026', which indicates a future publication relative to the current real-time (2024/2025). Without an explicit publication year in the abstract confirming it was released in 2020 or later, this paper fails the temporal inclusion criterion.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "DAiSEE.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "The document header explicitly states 'VOL. 14, NO. 8, AUGUST 2015', which is prior to the required publication year of 2020. Additionally, the abstract describes the creation and introduction of a dataset (DAiSEE) rather than presenting new empirical experimental results on existing methods.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "Emotional artificial intelligence in higher education A systematic review.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "The article is explicitly titled as a 'systematic review' and its abstract states it conducts a 'configurative systematic review,' which does not meet the inclusion criterion of being an empirical study with quantitative experimental results.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "Engagement Facial Expression Classification Using Landmark-Based Geometric with Bimodal 2-Stream Graph-Based CNN in Online Learning.pdf",
+      "screening_decision": "INCLUDE",
+      "exclusion_reason": "Meets inclusion criteria",
+      "status": "VERIFIED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": {
+        "title": "Engagement Facial Expression Classification Using Landmark-Based Geometric with Bimodal 2-Stream Graph-Based CNN in Online Learning",
+        "authors": "Muhammad Ariz Putra Rianto, Novanto Yudistira, Agus Wahyu Widodo",
+        "year": "When the paper was published (2025)",
+        "research_question": "How can a combined model of Graph Convolutional Network (GCN) and Convolutional Neural Network (CNN), utilizing facial landmarks and action units from the DAiSEE dataset, be used to classify engagement facial expressions in online learning?",
+        "method": "The study uses the DAiSEE dataset, extracting features from video frames using 68 landmark points and 52 types of action units. A comparison was made between GCN and CNN architectures for landmark extraction. The final model is a combined GCN and CNN architecture utilizing the LDAM loss function to address dataset imbalance.",
+        "dataset": "DAiSEE dataset (facial expressions in online learning)",
+        "key_metric": "Accuracy",
+        "evidence_quote": "The final results of the model comparison between GCN and CNN using facial landmarks resulted in an accuracy of 50.56% and 49.61%, respectively. The combined GCN and CNN model produces an accuracy of 50.89%. Furthermore, the combined GCN and CNN model using the LDAM loss function produces an accuracy of 52.24%.",
+        "evidence_page": 1
+      }
+    },
+    {
+      "filename": "FFDB feature fusion with debiased 3D landmark encoding and micro-expression augmentation for multimodal emotion recognition in e-learnin.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "The publication date is listed as June 4, 2026. Since the current date is prior to this future date, the paper has not yet been published and does not meet the inclusion criterion of being 'published in 2020 or later'.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "Human pose estimation based engagement detection in E-learning a hybrid approach.pdf",
+      "screening_decision": "INCLUDE",
+      "exclusion_reason": "Meets inclusion criteria",
+      "status": "VERIFIED",
+      "retries_used": 1,
+      "errors_caught": [
+        "HALLUCINATION_RISK: evidence_quote 'Multi-level engagement classification on the WACV2016 datase...' was NOT found verbatim in the PDF. Copy exact words from the text."
+      ],
+      "extraction": {
+        "title": "Human pose estimation based engagement detection in E-learning: a hybrid approach",
+        "authors": "Raji Gopinathan.N and Elizabeth Sherly",
+        "year": "2026",
+        "research_question": "How can a hybrid framework combining deep learning pose estimation (MoveNet) and machine learning classifiers (Random Forest, XGBoost) be used to detect student engagement in e-learning environments while ensuring privacy?",
+        "method": "The study employs a hybrid approach using the MoveNet architecture for skeletal feature extraction from upper-body pose images. These features are fed into ensemble learning classifiers, specifically Random Forest and XGBoost, utilizing a One-vs-Rest strategy to handle multi-level engagement classification.",
+        "dataset": "WACV2016 dataset (for multi-level classification) and a balanced custom dataset comprising 1324 upper-body pose images (for binary classification).",
+        "key_metric": "Accuracy, Precision, Recall, F1-score, and ROC curve metrics were used to evaluate model performance.",
+        "evidence_quote": "Multi-level engagement classification on the WACV2016 dataset, characterized by majority-to-minority class ratio of 5.45:1, demonstrated notable performance improvements with the One-vsRest strategy, achieving accuracies of 71.6% and 71.4% with XGBoost and Random Forest.",
+        "evidence_page": 1
+      }
+    },
+    {
+      "filename": "Intelligent recognition of students\u2019 behavior for smart learning environments.pdf",
+      "screening_decision": "INCLUDE",
+      "exclusion_reason": "Meets inclusion criteria",
+      "status": "VERIFIED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": {
+        "title": "Intelligent recognition of students' behavior for smart learning environments",
+        "authors": "Amr Abozeid, Ibrahim Alrashdi, Rasha M. Al-Makhlasawy",
+        "year": "",
+        "research_question": "How can the automatic detection of student behaviors be improved to overcome obstacles caused by class imbalance, restricted annotations, and slight visual resemblances among behavior categories?",
+        "method": "A metalearning framework combining Vision Transformers with Prototypical Networks, improved by supervised contrastive learning and hard negative mining. The process involves preprocessing and cropping input images using YAML annotations, converting inputs into patch embeddings handled by Transformer encoders, deriving class prototypes from the support set, and categorizing query samples through distance-based metrics within a few-shot learning framework based on episodes.",
+        "dataset": "SCB-05",
+        "key_metric": "Total accuracy of 91.3% under the 5-way 10-shot evaluation protocol",
+        "evidence_quote": "Extensive experiments were carried out on the SCB-05 dataset under 5-way few-shot settings to confirm the effectiveness of the proposed framework. The findings show that combining Vision Transformers with contrastive learning greatly enhances feature distinctiveness, whereas hard negative mining additionally boosts generalization. Under the 5-way 10-shot evaluation protocol, our method attains a total accuracy of 91.3% and a mean Average Precision, exceeding the performance of both baseline ProtoNet and Transformer variants without hard negative mining.",
+        "evidence_page": 1
+      }
+    },
+    {
+      "filename": "Multimodal Engagement Recognition From Image Traits Using Deep Learning Techniques.pdf",
+      "screening_decision": "INCLUDE",
+      "exclusion_reason": "Meets inclusion criteria",
+      "status": "VERIFIED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": {
+        "title": "Multimodal Engagement Recognition From Image Traits Using Deep Learning Techniques",
+        "authors": "AJITHA SUKUMARAN, ARUN MANOHARAN",
+        "year": "Our work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License",
+        "research_question": "How can image traits obtained from a camera (facial emotions, gaze tracking with head pose estimation, and eye blinking rate) be combined to propose an engagement recognition model for online classrooms?",
+        "method": "The method involves: 1) Implementing a face recognition model; 2) Training a facial emotion recognition model using a deep learning convolutional neural network with the FER 2013 dataset, assigning weights to classified emotions corresponding to academic affective states; 3) Using Dlib's face detector and shape predicting algorithm to identify gaze direction, head pose estimation, eye blinking rate, and eye status (closed or open); 4) Combining all these modalities to propose an engagement recognition system.",
+        "dataset": "FER 2013",
+        "key_metric": "Quiz score obtained at the end of each session",
+        "evidence_quote": "The experimental results of the proposed system were validated by the quiz score obtained at the end of each session.",
+        "evidence_page": 1
+      }
+    },
+    {
+      "filename": "Neural network-based dynamic adaptation and multimodal fusion for class-imbalanced educational data processing A systematic review.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "The paper is explicitly identified as a 'Survey paper' and its abstract states it 'comprehensively synthesizes 98 core empirical studies,' meaning it does not present original quantitative experimental results. It fails the inclusion criterion requiring an empirical study with new experiments.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "Optimizing student engagement detection using facial and behavioral features.pdf",
+      "screening_decision": "INCLUDE",
+      "exclusion_reason": "Meets inclusion criteria",
+      "status": "VERIFIED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": {
+        "title": "Optimizing student engagement detection using facial and behavioral features",
+        "authors": "Riju Das, Soumyabrata Dev",
+        "year": "2025",
+        "research_question": "How can facial images combined with behavioral features be integrated to automatically detect and classify student engagement in online and offline learning environments?",
+        "method": "The study extracts behavioral features correlated with pre-defined engagement labels for classification using machine learning techniques. Simultaneously, deep learning models are trained on both image and behavioral features. The relationship between facial action units (AUs) and engagement labels is analyzed using conditional activation probability, relative activation ratio, and the statistical discriminant coefficient (SDC). Public datasets WACV and DAiSEE are utilized for evaluation.",
+        "dataset": "WACV and DAiSEE",
+        "key_metric": "Accuracy",
+        "evidence_quote": "Experimental results demonstrate that integrating action units significantly enhances model performance, with XGBoost achieving the highest accuracy (82.9%) among traditional models and EfficientNet reaching the best performance (47.2%) in deep learning experiments.",
+        "evidence_page": 1
+      }
+    },
+    {
+      "filename": "The PRISMA 2020 statement an updated guideline for reporting.pdf",
+      "screening_decision": "EXCLUDE",
+      "exclusion_reason": "This is a guideline paper describing the methodology for conducting and reporting systematic reviews, not an empirical study with quantitative experimental results. It does not contain original data or experimental findings.",
+      "status": "EXCLUDED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": null
+    },
+    {
+      "filename": "Wu_CMOSE_Comprehensive_Multi-Modality_Online_Student_Engagement_Dataset_with_High-Quality_Labels_CVPRW_2024_paper.pdf",
+      "screening_decision": "INCLUDE",
+      "exclusion_reason": "Meets inclusion criteria",
+      "status": "VERIFIED",
+      "retries_used": 0,
+      "errors_caught": [],
+      "extraction": {
+        "title": "CMOSE: Comprehensive Multi-Modality Online Student Engagement Dataset with High-Quality Labels",
+        "authors": "Chi-Hsuan Wu, Shih-yang Liu, Xijie Huang, Xingbo Wang, Rong Zhang, Luca Minciullo, Wong Kai Yiu, Kenny Kwan, Kwang-Ting Cheng",
+        "year": "Not specified in text",
+        "research_question": "How can we address challenges such as poor label quality, extreme data imbalance, and intra-class variety in online student engagement detection?",
+        "method": "The CMOSE dataset with high-quality labels annotated according to psychological advice; a training mechanism named MocoRank to handle intra-class variety and ordinal patterns; combining video features with speech and audio features.",
+        "dataset": "CMOSE",
+        "key_metric": "Overall accuracy increased by 1.32% and average accuracy improved by 5.05%",
+        "evidence_quote": "MocoRank outperforms prior engagement detection frameworks, achieving a_ 1 _._ 32% _increase in overall accuracy and_ 5 _._ 05% _improvement in average accuracy.",
+        "evidence_page": 1
+      }
+    }
+  ]
+}

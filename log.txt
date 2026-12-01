@@ -1,0 +1,6 @@
+=== Run Complete (V2) in 2017.7s ===
+Papers processed : 21
+Verified         : 15
+Escalated (HITL) : 6
+Retries executed : 20
+Outputs saved to : ./outputs/ (comparison_matrix.csv, synthesis_brief.md, references.bib, audit_log.json)
